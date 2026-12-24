@@ -46,7 +46,7 @@ def get_llm_functions(allergens: tuple[str, ...]):
 # ---------------------------------------------------------------- input form
 with st.form("profile"):
     c1, c2, c3 = st.columns(3)
-    sex = c1.selectbox("Sex", ["Male", "Female"], help="Needed for the BMR formula.")
+    sex = c1.selectbox("Gender", ["Male", "Female"], help="Needed for the BMR formula.")
     age = c2.number_input("Age", min_value=18, max_value=80, value=25)
     gym_days = c3.slider("Gym days per week", 0, 7, 4)
     c4, c5, c6 = st.columns(3)
